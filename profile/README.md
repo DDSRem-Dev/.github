@@ -23,18 +23,18 @@
 
 #### 🌱 My latest projects
 
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (1 minute ago)
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (59 minutes ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (1 hour ago)
-- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (19 hours ago)
-- [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist) - 小雅Alist的相关周边 (21 hours ago)
+- [DDSRem-Dev/Shikigami](https://github.com/DDSRem-Dev/Shikigami) - Run Claude Code on a server, just as you would locally. (56 minutes ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (4 hours ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (4 hours ago)
+- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (6 hours ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (15 hours ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.1](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.1), 1 hour ago) - NAS媒体库自动化管理工具
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.1](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.1), 15 hours ago) - NAS媒体库自动化管理工具
 - [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.17](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.17), 1 day ago) - MoviePilot Rust 加速模块
 - [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.1](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.1), 2 days ago) - MoviePilot前端
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([AutoSubtitle_v2.0.2](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/AutoSubtitle_v2.0.2), 3 days ago) - MoviePilot官方插件市场
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([AutoSubtitle_v2.0.2](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/AutoSubtitle_v2.0.2), 4 days ago) - MoviePilot官方插件市场
 - [DDSRem-Dev/rtorrent-rutorrent-flood-Docker](https://github.com/DDSRem-Dev/rtorrent-rutorrent-flood-Docker) ([5.3.25-0.16.28](https://github.com/DDSRem-Dev/rtorrent-rutorrent-flood-Docker/releases/tag/5.3.25-0.16.28), 6 days ago)
 
 #### 🔨 Latest Pull Requests I published
