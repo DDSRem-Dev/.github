@@ -23,25 +23,25 @@
 
 #### 🌱 My latest projects
 
-- [zakotoys/notify-mcp](https://github.com/zakotoys/notify-mcp) - MCP server for built-in zako audio playback and native Windows/macOS desktop notifications. (59 minutes ago)
-- [zakotoys/dglab-mcp](https://github.com/zakotoys/dglab-mcp) - ​Model Context Protocol (MCP) server for DG-LAB Coyote hardware, enabling AI agent control in Cursor, Claude Desktop, and OpenCode. (1 hour ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (2 hours ago)
-- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (5 hours ago)
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (13 hours ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (6 hours ago)
+- [zakotoys/code-inspection](https://github.com/zakotoys/code-inspection) - Local multilingual code analysis and inspection for editors, terminals, and AI agents via CLI, MCP, and LSP. (21 hours ago)
+- [zakotoys/notify-mcp](https://github.com/zakotoys/notify-mcp) - MCP server for built-in zako audio playback and native Windows/macOS desktop notifications. (22 hours ago)
+- [zakotoys/dglab-mcp](https://github.com/zakotoys/dglab-mcp) - ​Model Context Protocol (MCP) server for DG-LAB Coyote hardware, enabling AI agent control in Cursor, Claude Desktop, and OpenCode. (23 hours ago)
+- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.2](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.2), 2 hours ago) - NAS媒体库自动化管理工具
-- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) ([v0.1.5](https://github.com/TicketZako/ZakoBili/releases/tag/v0.1.5), 19 hours ago) - 哔哩哔哩 会员购 购票工具
-- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.14](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.14), 20 hours ago) - ALLCPP CPP 购票工具
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.2](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.2), 1 day ago) - NAS媒体库自动化管理工具
+- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) ([v0.1.5](https://github.com/TicketZako/ZakoBili/releases/tag/v0.1.5), 1 day ago) - 哔哩哔哩 会员购 购票工具
+- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.14](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.14), 1 day ago) - ALLCPP CPP 购票工具
 - [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.2](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.2), 1 day ago) - MoviePilot前端
-- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.17](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.17), 2 days ago) - MoviePilot Rust 加速模块
+- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.17](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.17), 3 days ago) - MoviePilot Rust 加速模块
 
 #### 🔨 Latest Pull Requests I published
 
-- [chore: bump moviepilot-rust to 0.3.17](https://github.com/jxxghp/MoviePilot/pull/7753) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2 days ago)
-- [fix(deps): update dependency p115client to v0.0.9.7.8.3](https://github.com/DDSRem-Dev/MoviePilot-Plugins/pull/503) on [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) (1 week ago)
-- [chore: bump moviepilot-rust to 0.3.16](https://github.com/jxxghp/MoviePilot/pull/7583) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (1 week ago)
+- [chore: bump moviepilot-rust to 0.3.17](https://github.com/jxxghp/MoviePilot/pull/7753) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (3 days ago)
+- [fix(deps): update dependency p115client to v0.0.9.7.8.3](https://github.com/DDSRem-Dev/MoviePilot-Plugins/pull/503) on [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) (2 weeks ago)
+- [chore: bump moviepilot-rust to 0.3.16](https://github.com/jxxghp/MoviePilot/pull/7583) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2 weeks ago)
 - [chore: bump moviepilot-rust to 0.3.15](https://github.com/jxxghp/MoviePilot/pull/7559) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2 weeks ago)
 - [fix: stabilize cross-platform CI and native file handling](https://github.com/Nazumeki/manuslip/pull/1) on [Nazumeki/manuslip](https://github.com/Nazumeki/manuslip) (2026-11-05)
 
