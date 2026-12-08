@@ -23,19 +23,18 @@
 
 #### 🌱 My latest projects
 
-- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) - 哔哩哔哩 会员购 购票工具 (20 minutes ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (45 minutes ago)
-- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) - ALLCPP CPP 购票工具 (1 hour ago)
-- [Nazumeki/manuslip](https://github.com/Nazumeki/manuslip) - Local-first, cross-platform Markdown editor with seamless live preview and AST-level translation. (1 hour ago)
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (1 hour ago)
-- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (4 hours ago)
+- [zakotoys/notify-mcp](https://github.com/zakotoys/notify-mcp) - MCP server for built-in zako audio playback and native Windows/macOS desktop notifications. (59 minutes ago)
+- [zakotoys/dglab-mcp](https://github.com/zakotoys/dglab-mcp) - ​Model Context Protocol (MCP) server for DG-LAB Coyote hardware, enabling AI agent control in Cursor, Claude Desktop, and OpenCode. (1 hour ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (2 hours ago)
+- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (5 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (13 hours ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) ([v0.1.5](https://github.com/TicketZako/ZakoBili/releases/tag/v0.1.5), 20 minutes ago) - 哔哩哔哩 会员购 购票工具
-- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.14](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.14), 1 hour ago) - ALLCPP CPP 购票工具
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.2](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.2), 6 hours ago) - MoviePilot前端
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.1](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.1), 1 day ago) - NAS媒体库自动化管理工具
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.2](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.2), 2 hours ago) - NAS媒体库自动化管理工具
+- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) ([v0.1.5](https://github.com/TicketZako/ZakoBili/releases/tag/v0.1.5), 19 hours ago) - 哔哩哔哩 会员购 购票工具
+- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.14](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.14), 20 hours ago) - ALLCPP CPP 购票工具
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.2](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.2), 1 day ago) - MoviePilot前端
 - [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.17](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.17), 2 days ago) - MoviePilot Rust 加速模块
 
 #### 🔨 Latest Pull Requests I published
@@ -43,7 +42,7 @@
 - [chore: bump moviepilot-rust to 0.3.17](https://github.com/jxxghp/MoviePilot/pull/7753) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2 days ago)
 - [fix(deps): update dependency p115client to v0.0.9.7.8.3](https://github.com/DDSRem-Dev/MoviePilot-Plugins/pull/503) on [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) (1 week ago)
 - [chore: bump moviepilot-rust to 0.3.16](https://github.com/jxxghp/MoviePilot/pull/7583) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (1 week ago)
-- [chore: bump moviepilot-rust to 0.3.15](https://github.com/jxxghp/MoviePilot/pull/7559) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (1 week ago)
+- [chore: bump moviepilot-rust to 0.3.15](https://github.com/jxxghp/MoviePilot/pull/7559) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2 weeks ago)
 - [fix: stabilize cross-platform CI and native file handling](https://github.com/Nazumeki/manuslip/pull/1) on [Nazumeki/manuslip](https://github.com/Nazumeki/manuslip) (2026-11-05)
 
 ## 🔧 ENVIRONMENT
