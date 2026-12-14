@@ -23,20 +23,19 @@
 
 #### 🌱 My latest projects
 
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (10 minutes ago)
-- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (20 minutes ago)
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (31 minutes ago)
-- [zakotoys/dglab-mcp](https://github.com/zakotoys/dglab-mcp) - ​Model Context Protocol (MCP) server for DG-LAB Coyote hardware, enabling AI agent control in Cursor, Claude Desktop, and OpenCode. (2 hours ago)
-- [zakotoys/notify-mcp](https://github.com/zakotoys/notify-mcp) - MCP server for built-in zako audio playback and native Windows/macOS desktop notifications. (2 hours ago)
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (18 hours ago)
+- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (1 hour ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (2 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (3 hours ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (9 hours ago)
+- [DDSRem-Dev/audiobookshelf-Docker](https://github.com/DDSRem-Dev/audiobookshelf-Docker) - A better audiobookshelf image (14 hours ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([CrossSeed_v2.4.4](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/CrossSeed_v2.4.4), 18 hours ago) - MoviePilot官方插件市场
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.10](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.10), 21 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.4](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.4), 1 day ago) - MoviePilot前端
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.3](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.3), 2 days ago) - NAS媒体库自动化管理工具
-- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) ([v0.1.5](https://github.com/TicketZako/ZakoBili/releases/tag/v0.1.5), 5 days ago) - 哔哩哔哩 会员购 购票工具
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.4](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.4), 3 hours ago) - NAS媒体库自动化管理工具
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([SpeedLimiter_v2.4.0](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/SpeedLimiter_v2.4.0), 9 hours ago) - MoviePilot官方插件市场
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.10](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.10), 1 day ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.4](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.4), 2 days ago) - MoviePilot前端
+- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) ([v0.1.5](https://github.com/TicketZako/ZakoBili/releases/tag/v0.1.5), 6 days ago) - 哔哩哔哩 会员购 购票工具
 
 #### 🔨 Latest Pull Requests I published
 
