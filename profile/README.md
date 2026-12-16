@@ -23,19 +23,20 @@
 
 #### 🌱 My latest projects
 
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (33 minutes ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (35 minutes ago)
-- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (45 minutes ago)
-- [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist) - 小雅Alist的相关周边 (7 hours ago)
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (15 hours ago)
+- [zakotoys/dglab-mcp](https://github.com/zakotoys/dglab-mcp) - ​Model Context Protocol (MCP) server for DG-LAB Coyote hardware, enabling AI agent control in Cursor, Claude Desktop, and OpenCode. (56 minutes ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (4 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (4 hours ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (4 hours ago)
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (5 hours ago)
+- [DDSRem-Dev/LidSleepGuard](https://github.com/DDSRem-Dev/LidSleepGuard) - A macOS LaunchAgent that requests sleep if a MacBook stays awake after you close the lid and unplug power. (6 hours ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.6](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.6), 52 minutes ago) - MoviePilot前端
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.12](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.12), 13 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.5](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.5), 21 hours ago) - NAS媒体库自动化管理工具
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([SpeedLimiter_v2.4.0](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/SpeedLimiter_v2.4.0), 2 days ago) - MoviePilot官方插件市场
-- [TicketZako/ZakoBili](https://github.com/TicketZako/ZakoBili) ([v0.1.5](https://github.com/TicketZako/ZakoBili/releases/tag/v0.1.5), 1 week ago) - 哔哩哔哩 会员购 购票工具
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.12.2](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.12.2), 3 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([AutoSignIn_v3.0.19](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/AutoSignIn_v3.0.19), 4 hours ago) - MoviePilot官方插件市场
+- [DDSRem-Dev/LidSleepGuard](https://github.com/DDSRem-Dev/LidSleepGuard) ([v1.0.0](https://github.com/DDSRem-Dev/LidSleepGuard/releases/tag/v1.0.0), 6 hours ago) - A macOS LaunchAgent that requests sleep if a MacBook stays awake after you close the lid and unplug power.
+- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.15](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.15), 8 hours ago) - ALLCPP CPP 购票工具
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.6](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.6), 16 hours ago) - MoviePilot前端
 
 #### 🔨 Latest Pull Requests I published
 
