@@ -23,24 +23,23 @@
 
 #### 🌱 My latest projects
 
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (3 hours ago)
-- [zakotoys/code-inspection](https://github.com/zakotoys/code-inspection) - Local multilingual code analysis and inspection for editors, terminals, and AI agents via CLI, MCP, and LSP. (3 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (3 hours ago)
 - [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (3 hours ago)
-- [zakotoys/notify-mcp](https://github.com/zakotoys/notify-mcp) - MCP server for built-in zako audio playback and native Windows/macOS desktop notifications. (5 hours ago)
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (7 hours ago)
-- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (11 hours ago)
+- [zakotoys/dglab-mcp](https://github.com/zakotoys/dglab-mcp) - ​Model Context Protocol (MCP) server for DG-LAB Coyote hardware, enabling AI agent control in Cursor, Claude Desktop, and OpenCode. (6 hours ago)
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (13 hours ago)
+- [zakotoys/code-inspection](https://github.com/zakotoys/code-inspection) - Local multilingual code analysis and inspection for editors, terminals, and AI agents via CLI, MCP, and LSP. (14 hours ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.2](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.2), 2 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.7](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.7), 6 hours ago) - NAS媒体库自动化管理工具
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.7](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.7), 7 hours ago) - MoviePilot前端
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([AutoSports_v3.1.2](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/AutoSports_v3.1.2), 18 hours ago) - MoviePilot官方插件市场
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.2](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.2), 12 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.7](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.7), 16 hours ago) - NAS媒体库自动化管理工具
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.7](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.7), 17 hours ago) - MoviePilot前端
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([AutoSports_v3.1.2](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/AutoSports_v3.1.2), 1 day ago) - MoviePilot官方插件市场
 - [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.16](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.16), 1 day ago) - ALLCPP CPP 购票工具
 
 #### 🔨 Latest Pull Requests I published
 
-- [chore: bump moviepilot-rust to 0.3.17](https://github.com/jxxghp/MoviePilot/pull/7753) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (1 week ago)
+- [chore: bump moviepilot-rust to 0.3.17](https://github.com/jxxghp/MoviePilot/pull/7753) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2 weeks ago)
 - [fix(deps): update dependency p115client to v0.0.9.7.8.3](https://github.com/DDSRem-Dev/MoviePilot-Plugins/pull/503) on [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) (3 weeks ago)
 - [chore: bump moviepilot-rust to 0.3.16](https://github.com/jxxghp/MoviePilot/pull/7583) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (3 weeks ago)
 - [chore: bump moviepilot-rust to 0.3.15](https://github.com/jxxghp/MoviePilot/pull/7559) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (3 weeks ago)
