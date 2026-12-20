@@ -23,19 +23,19 @@
 
 #### 🌱 My latest projects
 
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (13 minutes ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (3 hours ago)
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (11 hours ago)
-- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) - MoviePilot Rust 加速模块 (12 hours ago)
-- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) - ALLCPP CPP 购票工具 (18 hours ago)
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (1 hour ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (4 hours ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (5 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (5 hours ago)
+- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) - MoviePilot Rust 加速模块 (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([EpisodeFill_v1.3.0](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/EpisodeFill_v1.3.0), 11 hours ago) - MoviePilot官方插件市场
-- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.19](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.19), 12 hours ago) - MoviePilot Rust 加速模块
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.3](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.3), 18 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
-- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.16](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.16), 18 hours ago) - ALLCPP CPP 购票工具
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.7](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.7), 1 day ago) - NAS媒体库自动化管理工具
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([AutoSignIn_v3.0.20](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/AutoSignIn_v3.0.20), 5 hours ago) - MoviePilot官方插件市场
+- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.19](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.19), 1 day ago) - MoviePilot Rust 加速模块
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.3](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.3), 1 day ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.16](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.16), 1 day ago) - ALLCPP CPP 购票工具
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.7](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.7), 2 days ago) - NAS媒体库自动化管理工具
 
 #### 🔨 Latest Pull Requests I published
 
