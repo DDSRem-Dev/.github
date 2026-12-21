@@ -23,26 +23,27 @@
 
 #### 🌱 My latest projects
 
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (12 hours ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (15 hours ago)
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (16 hours ago)
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (16 hours ago)
-- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) - MoviePilot Rust 加速模块 (1 day ago)
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (3 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (6 hours ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (7 hours ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (7 hours ago)
+- [DDSRem-Dev/audiobookshelf-Docker](https://github.com/DDSRem-Dev/audiobookshelf-Docker) - A better audiobookshelf image (12 hours ago)
+- [DDSRem-Dev/rtorrent-rutorrent-flood-Docker](https://github.com/DDSRem-Dev/rtorrent-rutorrent-flood-Docker) (12 hours ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.4](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.4), 10 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([AutoSignIn_v3.0.20](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/AutoSignIn_v3.0.20), 16 hours ago) - MoviePilot官方插件市场
-- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.19](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.19), 1 day ago) - MoviePilot Rust 加速模块
-- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.16](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.16), 1 day ago) - ALLCPP CPP 购票工具
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.7](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.7), 2 days ago) - NAS媒体库自动化管理工具
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.5](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.5), 1 hour ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([EpisodeFill_v1.4.0](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/EpisodeFill_v1.4.0), 7 hours ago) - MoviePilot官方插件市场
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.8](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.8), 7 hours ago) - MoviePilot前端
+- [DDSRem-Dev/rtorrent-rutorrent-flood-Docker](https://github.com/DDSRem-Dev/rtorrent-rutorrent-flood-Docker) ([5.3.29-0.16.29](https://github.com/DDSRem-Dev/rtorrent-rutorrent-flood-Docker/releases/tag/5.3.29-0.16.29), 12 hours ago)
+- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.19](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.19), 2 days ago) - MoviePilot Rust 加速模块
 
 #### 🔨 Latest Pull Requests I published
 
 - [chore: bump moviepilot-rust to 0.3.17](https://github.com/jxxghp/MoviePilot/pull/7753) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2 weeks ago)
 - [fix(deps): update dependency p115client to v0.0.9.7.8.3](https://github.com/DDSRem-Dev/MoviePilot-Plugins/pull/503) on [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) (3 weeks ago)
 - [chore: bump moviepilot-rust to 0.3.16](https://github.com/jxxghp/MoviePilot/pull/7583) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (3 weeks ago)
-- [chore: bump moviepilot-rust to 0.3.15](https://github.com/jxxghp/MoviePilot/pull/7559) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (3 weeks ago)
+- [chore: bump moviepilot-rust to 0.3.15](https://github.com/jxxghp/MoviePilot/pull/7559) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (4 weeks ago)
 - [fix: stabilize cross-platform CI and native file handling](https://github.com/Nazumeki/manuslip/pull/1) on [Nazumeki/manuslip](https://github.com/Nazumeki/manuslip) (2026-11-05)
 
 ## 🔧 ENVIRONMENT
