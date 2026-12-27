@@ -23,19 +23,19 @@
 
 #### 🌱 My latest projects
 
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (6 hours ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (6 hours ago)
-- [zakotoys/code-inspection](https://github.com/zakotoys/code-inspection) - Local multilingual code analysis and inspection for editors, terminals, and AI agents via CLI, MCP, and LSP. (9 hours ago)
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (16 hours ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (49 minutes ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (4 hours ago)
+- [zakotoys/code-inspection](https://github.com/zakotoys/code-inspection) - Local multilingual code analysis and inspection for editors, terminals, and AI agents via CLI, MCP, and LSP. (20 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (1 day ago)
 - [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist) - 小雅Alist的相关周边 (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([BrushFlow_v6.1.11](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/BrushFlow_v6.1.11), 6 hours ago) - MoviePilot官方插件市场
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([SubtitleAgentBridge_v1.2.1](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/SubtitleAgentBridge_v1.2.1), 49 minutes ago) - MoviePilot官方插件市场
 - [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.3.10](https://github.com/jxxghp/MoviePilot/releases/tag/v3.3.10), 1 day ago) - NAS媒体库自动化管理工具
 - [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.16](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.16), 2 days ago) - ALLCPP CPP 购票工具
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.10](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.10), 2 days ago) - MoviePilot前端
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.9](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.9), 2 days ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.3.10](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.3.10), 3 days ago) - MoviePilot前端
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.13.9](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.13.9), 3 days ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
 
 #### 🔨 Latest Pull Requests I published
 
