@@ -23,23 +23,23 @@
 
 #### 🌱 My latest projects
 
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (1 hour ago)
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (1 hour ago)
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (6 hours ago)
-- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) - MoviePilot Rust 加速模块 (14 hours ago)
-- [Nazumeki/manuslip](https://github.com/Nazumeki/manuslip) - Local-first, cross-platform Markdown editor with seamless live preview and AST-level translation. (1 day ago)
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (7 minutes ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (38 minutes ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (7 hours ago)
+- [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) - MoviePilot 第三方插件 (13 hours ago)
+- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) - MoviePilot Rust 加速模块 (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.4.1](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.4.1), 1 hour ago) - MoviePilot前端
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.4.0](https://github.com/jxxghp/MoviePilot/releases/tag/v3.4.0), 5 hours ago) - NAS媒体库自动化管理工具
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([UpdateWeChatIp_v2.0.4](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/UpdateWeChatIp_v2.0.4), 6 hours ago) - MoviePilot官方插件市场
-- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.21](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.21), 14 hours ago) - MoviePilot Rust 加速模块
-- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.16](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.16), 4 days ago) - ALLCPP CPP 购票工具
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([MalSync_v1.0.0](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/MalSync_v1.0.0), 7 hours ago) - MoviePilot官方插件市场
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.4.1](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.4.1), 15 hours ago) - MoviePilot前端
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.4.0](https://github.com/jxxghp/MoviePilot/releases/tag/v3.4.0), 19 hours ago) - NAS媒体库自动化管理工具
+- [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.21](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.21), 1 day ago) - MoviePilot Rust 加速模块
+- [TicketZako/ZakoCPP](https://github.com/TicketZako/ZakoCPP) ([v0.1.16](https://github.com/TicketZako/ZakoCPP/releases/tag/v0.1.16), 5 days ago) - ALLCPP CPP 购票工具
 
 #### 🔨 Latest Pull Requests I published
 
-- [chore: bump moviepilot-rust to 0.3.21](https://github.com/jxxghp/MoviePilot/pull/8135) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (14 hours ago)
+- [chore: bump moviepilot-rust to 0.3.21](https://github.com/jxxghp/MoviePilot/pull/8135) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (1 day ago)
 - [chore: bump moviepilot-rust to 0.3.17](https://github.com/jxxghp/MoviePilot/pull/7753) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (3 weeks ago)
 - [fix(deps): update dependency p115client to v0.0.9.7.8.3](https://github.com/DDSRem-Dev/MoviePilot-Plugins/pull/503) on [DDSRem-Dev/MoviePilot-Plugins](https://github.com/DDSRem-Dev/MoviePilot-Plugins) (2026-11-24)
 - [chore: bump moviepilot-rust to 0.3.16](https://github.com/jxxghp/MoviePilot/pull/7583) on [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) (2026-11-24)
