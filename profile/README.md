@@ -23,18 +23,18 @@
 
 #### 🌱 My latest projects
 
-- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (1 hour ago)
 - [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) - NAS媒体库自动化管理工具 (2 hours ago)
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (5 hours ago)
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (5 hours ago)
-- [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist) - 小雅Alist的相关周边 (11 hours ago)
+- [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) - MoviePilot前端 (3 hours ago)
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) - MoviePilot官方插件市场 (6 hours ago)
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。 (6 hours ago)
+- [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist) - 小雅Alist的相关周边 (20 hours ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([CloudArchiveTransfer_v2.0.0](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/CloudArchiveTransfer_v2.0.0), 5 hours ago) - MoviePilot官方插件市场
-- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.14](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.14), 16 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [DDSRem-Dev/crossdesk-mobile](https://github.com/DDSRem-Dev/crossdesk-mobile) ([v1.7.14.1](https://github.com/DDSRem-Dev/crossdesk-mobile/releases/tag/v1.7.14.1), 2 hours ago) - Native iOS & Android remote desktop client for CrossDesk with Liquid Glass UI, shared C++17 engine & macOS companion | 基于 CrossDesk 的 iOS/Android 移动端远控客户端，Liquid Glass 界面与 macOS 桌面伴侣。
+- [jxxghp/MoviePilot-Plugins](https://github.com/jxxghp/MoviePilot-Plugins) ([CloudArchiveTransfer_v2.1.0](https://github.com/jxxghp/MoviePilot-Plugins/releases/tag/CloudArchiveTransfer_v2.1.0), 6 hours ago) - MoviePilot官方插件市场
 - [jxxghp/MoviePilot-Frontend](https://github.com/jxxghp/MoviePilot-Frontend) ([v3.4.2](https://github.com/jxxghp/MoviePilot-Frontend/releases/tag/v3.4.2), 1 day ago) - MoviePilot前端
-- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.4.1](https://github.com/jxxghp/MoviePilot/releases/tag/v3.4.1), 1 day ago) - NAS媒体库自动化管理工具
+- [jxxghp/MoviePilot](https://github.com/jxxghp/MoviePilot) ([v3.4.1](https://github.com/jxxghp/MoviePilot/releases/tag/v3.4.1), 2 days ago) - NAS媒体库自动化管理工具
 - [jxxghp/MoviePilot-Rust](https://github.com/jxxghp/MoviePilot-Rust) ([v0.3.21](https://github.com/jxxghp/MoviePilot-Rust/releases/tag/v0.3.21), 3 days ago) - MoviePilot Rust 加速模块
 
 #### 🔨 Latest Pull Requests I published
